@@ -12,7 +12,7 @@
   year: 2026
   type: preprint
   selected: true
-  image: "/assets/images/papers/ts-icl-v2-teaser.png"
+  image: "/assets/images/papers/ts-icl-v2-arch.png"
   links:
     - label: "paper"
       url: "/assets/files/TS_ICL_v2_Technical_Report.pdf"
