@@ -22,13 +22,6 @@
       url: "https://huggingface.co/taharnbl/TS-ICL"
     - label: "package"
       url: "https://pypi.org/project/tsicl/"
-  bibtex: |
-    @techreport{lenaour2026tsiclv2,
-      title       = {{TS-ICL} v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification},
-      author      = {Le Naour, Etienne and Nabil, Tahar and Vautier, Nicolas},
-      institution = {EDF R\&D},
-      year        = {2026}
-    }
 
 - title: "TS-ICL: A Flexible Time-Indexed Foundation Model for Time Series via In-Context Learning"
   authors: "E. Le Naour*, T. Nabil*, A. Petralia"
