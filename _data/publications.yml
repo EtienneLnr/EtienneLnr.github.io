@@ -8,14 +8,14 @@
 
 - title: "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification"
   authors: "E. Le Naour*, T. Nabil*, N. Vautier"
-  venue: "Technical report"
+  venue: "arXiv"
   year: 2026
   type: preprint
   selected: true
   image: "/assets/images/papers/ts-icl-v2-arch.png"
   links:
     - label: "paper"
-      url: "/assets/files/TS_ICL_v2_Technical_Report.pdf"
+      url: "https://arxiv.org/pdf/2612.13610"
     - label: "code"
       url: "https://github.com/EDF-Lab/ts-icl"
     - label: "weights"
