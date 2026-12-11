@@ -1,5 +1,20 @@
 # Most recent first. `text` accepts inline HTML.
 # The home page shows the first 5 items.
+- date: "Dec 2026"
+  text: >-
+    <strong>TS-ICL v2</strong> is released: a continuous time series foundation
+    model for <strong>forecasting</strong>, <strong>imputation</strong> and
+    <strong>classification</strong>, with open weights and a Python package.
+  links:
+    - label: "paper"
+      url: "https://arxiv.org/pdf/2612.13610"
+    - label: "code"
+      url: "https://github.com/EDF-Lab/ts-icl"
+    - label: "weights"
+      url: "https://huggingface.co/taharnbl/TS-ICL"
+    - label: "package"
+      url: "https://pypi.org/project/tsicl/"
+
 - date: "Nov 2026"
   text: >-
     I co-organized the workshop <strong>Transfer Learning and Time Series

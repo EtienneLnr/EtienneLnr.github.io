@@ -48,6 +48,7 @@
   venue: "IEEE ICDM"
   year: 2026
   type: conference
+  award: "Best Poster Runner-up Award"
   image: "/assets/images/papers/loadiff.png"
   links:
     - label: "paper"
